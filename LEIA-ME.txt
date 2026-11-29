@@ -1,0 +1,14 @@
+LIVE MINER 3D V3 — ANDROID / HOSPEDAGEM ONLINE
+
+O HTML funciona sozinho apenas no modo teste. A live real exige o servidor Node hospedado em um endereço HTTPS. Não instale Node no celular.
+
+PUBLICAÇÃO (pelo navegador do celular):
+1. Extraia o ZIP, crie um repositório novo no GitHub e envie os arquivos da pasta (index.html, server.cjs, package.json, render.yaml, server.test.cjs).
+2. Em https://dashboard.render.com, conecte o GitHub, escolha New > Blueprint, selecione o repositório e aplique render.yaml. Alternativamente escolha Web Service, runtime Node, plano Free, Build Command npm install e Start Command npm start.
+3. Abra o endereço HTTPS onrender.com informado pelo painel. /health deve responder {"ok":true,"version":3}.
+4. Digite o @ de uma conta em live e toque Conectar. O jogo mostra o estado e, em caso de erro, permite reconectar sem resetar a rodada.
+5. Se o conector exigir assinatura, verifique https://ttlc.docs.isaackogan.com/troubleshooting/ e o provedor https://www.eulerstream.com/. Se possuir uma chave compatível, adicione SIGN_API_KEY nas variáveis secretas do Render. Nunca publique a chave no GitHub nem envie senha do TikTok.
+
+Mecânica V2 preservada: 50 blocos iniciais, um toque quebra um bloco; presentes somam blocos (1 moeda = 5 por padrão), likes configuráveis (50 = 5 por padrão), contagem de 10s com bips, cancelamento por interações, vitória com fogos e reinício. Em live, perda da conexão interrompe a contagem e pausa mineração para não declarar vitória sem receber eventos. Reconexão manual mantém o contador; eventos ocorridos durante a desconexão podem ser perdidos. O limite de conexões simultâneas padrão é 4. Modo limpo mantém a engrenagem acessível no celular.
+
+Testes locais: sintaxe do JS e servidor, rota /health, conexão simulada, presentes e likes em formatos modernos, deduplicação, desconexão. O ambiente de criação não acessa o registro npm; dependência real e live não foram testadas. Conector comunitário não oficial sujeito a mudanças, limites e possível chave/plano pago; hospedagem ainda não publicada. O plano gratuito pode suspender o servidor por inatividade. A transmissão de tela do celular depende da elegibilidade do app TikTok.
