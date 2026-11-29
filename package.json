@@ -1,1 +1,1 @@
-{"name":"live-miner-3d-v3","version":"3.0.0","private":true,"scripts":{"start":"node server.cjs","test":"node --test server.test.cjs"},"engines":{"node":"22.x"},"dependencies":{"tiktok-live-connector":"latest"}}
+{"name":"live-miner-3d-v4","version":"4.0.0","private":true,"scripts":{"start":"node server.cjs","test":"node --test server.test.cjs"},"engines":{"node":"22.x"},"dependencies":{"tiktok-live-connector":"latest"}}
